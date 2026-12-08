@@ -1,5 +1,7 @@
-# Jesse Houwing
+# ECO-SYS Multi Language SDK
 
-![ Jesse Houwing ](https://github.com/jessehouwing.png?size=200)
+**Domain:** Languages and application stacks
 
-GitHub profile: https://github.com/jessehouwing
+**Project concept:** Explore interoperable patterns and adapters across language, framework, and application toolchains.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
