@@ -1,2 +1,5 @@
-# Stars-jessehouwing
-GitHub Stars profile: Jesse Houwing (@jessehouwing)
+# Jesse Houwing
+
+![ Jesse Houwing ](https://github.com/jessehouwing.png?size=200)
+
+GitHub profile: https://github.com/jessehouwing
