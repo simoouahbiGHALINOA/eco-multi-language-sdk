@@ -60,13 +60,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌿 Project and live website
+## 💻 🛠️ 🧩 💡 🧰 🧄 🐧 Multi Language Sdk
 
-**Multi Language Sdk** - Multi Language SDK is an ECO-SYS project concept for Languages and application stacks, documented in a dedicated repository.
+**About:** Multi Language SDK is an ECO-SYS project concept for Languages and application stacks, documented in a dedicated repository.
 
 🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-multi-language-sdk/](https://simoouahbighalinoa.github.io/eco-multi-language-sdk/)
 
-🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
 
 ✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
